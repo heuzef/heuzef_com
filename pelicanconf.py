@@ -28,8 +28,6 @@ SITEIMAGE = "assets/logo_heuzef_hd.png"
 ICONS = (
             ('linkedin', 'https://www.linkedin.com/in/heuzef/'),
             ('git', 'https://github.com/heuzef'),
-            ('fas fa-heartbeat', 'https://status.heuzef.com'),
-            ('fas fa-map', 'https://network.heuzef.com'),
             ('rss', 'https://heuzef.com/feeds/all.atom.xml'),
          )
 
