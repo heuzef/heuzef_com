@@ -18,10 +18,12 @@ Comment savent-ils que votre numéro est valide ? Très simple, vous avez répon
 La stratégie n'est pas d'indiquer que vous ne souhaitez pas être contacté via une liste d'opposition aussi efficace que le "stop pub" sur votre boîte aux lettres ... mais plutôt d'effectuer une manipulation technique sur votre ligne téléphonique qui bloque ces appels, sans passer par votre téléphone ou une application foireuse.
 
 # Les règles du jeu qui rendent cela possible ⚖️
-[Le plan de numérotation adopté par l'ARCEP](https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-pratiques/plan-numerotation-professionnels.html) applicable dès 2023 a pour objectif notamment de renforcer la protection des utilisateurs contre les fraudes et abus. Ce dernier oblige depuis les centres d'appels qui respectent la loi à exploiter des **NPV** (numéros polyvalents vérifiés), autrement, ils prennent cher. Concrètement, cela les oblige à utiliser une plage de numéros avec les 12 racines communes suivantes :
+[Le plan de numérotation adopté par l'ARCEP](https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-pratiques/plan-numerotation-professionnels.html) applicable dès 2023 a pour objectif notamment de renforcer la protection des utilisateurs contre les fraudes et abus. Ce dernier oblige depuis les centres d'appels qui respectent la loi à exploiter des **NPV** (numéros polyvalents vérifiés), autrement, ils prennent cher. Concrètement, cela les oblige à utiliser une plage de numéros avec les 22 racines communes suivantes :
 
 * 01 62
 * 01 63
+* 02 68 8
+* 02 68 9
 * 02 70
 * 02 71
 * 03 77
@@ -30,6 +32,14 @@ La stratégie n'est pas d'indiquer que vous ne souhaitez pas être contacté via
 * 04 25
 * 05 68
 * 05 69
+* 05 98 7
+* 05 98 8
+* 05 98 9
+* 09 47 5
+* 09 47 6
+* 09 47 7
+* 09 47 8
+* 09 47 9
 * 09 48
 * 09 49
 
@@ -64,7 +74,7 @@ Ainsi, en saisissant la syntaxe ``0162*``, c'est un filtre sur l'intégralité d
 
 ![demarchage_telephonique_004](../../assets/demarchage_telephonique_004.png)
 
-Vous avez compris, il nous suffit donc de créer 12 filtres avec cette syntaxe pour bloquer tous les NPV. Cela donne quelque chose comme ceci :
+Vous avez compris, il nous suffit donc de créer 22 filtres avec cette syntaxe (par exemple ``02688*`` ou ``09475*`` pour les racines à 5 chiffres) pour bloquer tous les NPV. Cela donne quelque chose comme ceci :
 
 ![demarchage_telephonique_005](../../assets/demarchage_telephonique_005.png)
 
